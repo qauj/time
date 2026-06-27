@@ -1,0 +1,25 @@
+name: Prime1v1
+version: 1.0
+main: com.primesmp.prime1v1.Prime1v1
+api-version: 1.21
+author: PRIMESMP
+description: Professional 1v1 duel arena plugin
+
+commands:
+  pos1:
+    description: Set position 1
+    permission: prime1v1.admin
+  pos2:
+    description: Set position 2
+    permission: prime1v1.admin
+  prime1v1:
+    description: Main arena management command
+    permission: prime1v1.admin
+
+permissions:
+  prime1v1.admin:
+    description: Full access to arena management
+    default: op
+  prime1v1.use:
+    description: Ability to use arenas
+    default: true
